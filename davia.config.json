@@ -1,0 +1,1 @@
+{ "language": "csharp", "include": ["**/*.cs"], "exclude": ["bin","obj"] } 
